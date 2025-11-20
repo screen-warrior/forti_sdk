@@ -1,0 +1,3 @@
+malware.internal
+sub.domain.com
+another.site.org

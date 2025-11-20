@@ -1,0 +1,10 @@
+192.168.1.1
+8.8.8.8
+http://example.com
+https://secure.org
+malware.internal
+sub.domain.com
+invalid@@.com
+300.300.300.300
+ftp://nothttp.com
+another.site.org
